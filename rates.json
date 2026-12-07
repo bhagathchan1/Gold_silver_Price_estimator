@@ -1,15 +1,15 @@
 {
   "gold24": {
-    "Hyderabad": 13200.0,
-    "Karimnagar": 13200.0,
-    "Chennai": 13200.0
+    "Hyderabad": 13199.0,
+    "Karimnagar": 13199.0,
+    "Chennai": 13199.0
   },
   "silver999": {
-    "Hyderabad": 175.0,
-    "Karimnagar": 175.0,
-    "Chennai": 175.0
+    "Hyderabad": 174.9,
+    "Karimnagar": 174.9,
+    "Chennai": 174.9
   },
   "goldSource": "https://groww.in/gold-rates/gold-rate-today-in-{}",
   "silverSource": "https://groww.in/silver-rates/silver-rates-in-{}",
-  "updatedAt": "2026-12-06T21:53:27+00:00"
+  "updatedAt": "2026-12-07T03:30:46+00:00"
 }
